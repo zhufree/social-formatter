@@ -1,0 +1,28 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Social Formatter",
+  "version": "0.1.0",
+  "description": "Add Bold / Italic / Underline controls to Instagram and Bluesky editors.",
+  "permissions": [],
+  "host_permissions": [
+    "https://www.instagram.com/*",
+    "https://instagram.com/*",
+    "https://bsky.app/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*",
+        "https://instagram.com/*",
+        "https://bsky.app/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "css": [
+        "src/content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

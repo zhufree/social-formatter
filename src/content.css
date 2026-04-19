@@ -1,0 +1,65 @@
+﻿.sf-toolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  margin: 0 0 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  z-index: 9999;
+}
+
+.sf-toolbar-inline {
+  margin: 0 10px 0 0;
+  padding: 2px;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  gap: 4px;
+}
+
+.sf-toolbar-inline .sf-btn {
+  min-width: 30px;
+  height: 30px;
+  border-radius: 8px;
+}
+
+.sf-toolbar-bsky {
+  margin: 0 8px 0 0;
+}
+
+.sf-toolbar-bsky .sf-btn {
+  min-width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: none;
+  background: #ffffff;
+  color: #006aff;
+  font-weight: 700;
+}
+
+.sf-toolbar-bsky .sf-btn:hover {
+  background: #eef4ff;
+}
+
+.sf-btn {
+  min-width: 28px;
+  height: 28px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  background: #f7f7f7;
+  color: #222;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sf-btn:hover {
+  background: #ececec;
+}
+
+.sf-btn:active {
+  transform: translateY(1px);
+}
