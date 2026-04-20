@@ -13,11 +13,22 @@
     {
       "matches": [
         "https://www.instagram.com/*",
-        "https://instagram.com/*",
+        "https://instagram.com/*"
+      ],
+      "js": [
+        "src/content-instagram.js"
+      ],
+      "css": [
+        "src/content.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
         "https://bsky.app/*"
       ],
       "js": [
-        "src/content.js"
+        "src/content-bluesky.js"
       ],
       "css": [
         "src/content.css"
